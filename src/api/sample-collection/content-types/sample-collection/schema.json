@@ -1,0 +1,30 @@
+{
+  "kind": "collectionType",
+  "collectionName": "sample_collections",
+  "info": {
+    "singularName": "sample-collection",
+    "pluralName": "sample-collections",
+    "displayName": "Sample collection"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "attributes": {
+    "Sample_name": {
+      "type": "string"
+    },
+    "sample_age": {
+      "type": "integer",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    }
+  }
+}

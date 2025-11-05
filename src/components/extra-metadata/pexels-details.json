@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_extra_metadata_pexels_details",
+  "info": {
+    "displayName": "Pexels Details"
+  },
+  "options": {},
+  "attributes": {
+    "photographer_url": {
+      "type": "string"
+    },
+    "pexels_id": {
+      "type": "integer"
+    },
+    "avg_color": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}
